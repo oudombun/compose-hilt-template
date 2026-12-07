@@ -1,8 +1,6 @@
-# Android Starter (Hilt)
+# Compose Hilt Template
 
 Single-module Android starter template using Kotlin, Jetpack Compose, and Hilt.
-
-Originally created as a Groovy/XML Dagger-Hilt boilerplate — rebuilt in 2026 with Kotlin DSL, Version Catalog, KSP, Jetpack Compose, and Navigation 3.
 
 ## Included
 
@@ -30,6 +28,14 @@ com.oudombun.starter/
     ├── home/
     └── detail/
 ```
+
+## Updates
+
+**2026**
+- Rebuilt original Groovy/XML Dagger-Hilt boilerplate into Kotlin DSL + Gradle Version Catalog
+- Migrated from KAPT & XML Fragments to `KSP`, `Jetpack Compose`, `Material 3`, and `Jetpack Navigation 3`
+- Upgraded to Kotlin `2.2.10`, AGP `8.13.2`, Hilt `2.57.2`, Room `2.8.5`, DataStore `1.3.0`, Retrofit `2.11.0`, and Target SDK `36`
+- Removed tracked `.gradle/`, `.idea/`, and `local.properties` files
 
 ## License
 
